@@ -28,9 +28,9 @@ Open `/plugin` in Antigravity, expand **ai-puffer** under Installed, and choose 
 
 ## First requests
 
-- “Show me an overview of my WordPress website. Do not change anything.”
-- “Draft a welcome post for my website without publishing it.”
-- “Find five products whose descriptions could be improved.”
+- “Use AI Puffer to show an overview of my WordPress website. Do not change anything.”
+- “Use AI Puffer to draft a welcome post for my website without publishing it.”
+- “Use AI Puffer to find five products whose descriptions could be improved.”
 
 Available operations depend on your installed plugins, edition, WordPress permissions and chosen access level. Read only access cannot make changes; Standard may require approval. Paid-only WordPress features still require their normal license.
 
@@ -44,19 +44,6 @@ The package contains only connector metadata and a logo. The hosted service prov
 
 [Manual](https://aipower.org/docs/) · [Support](mailto:support@aipower.org)
 
-## Validation and reviewer checks
+## License
 
-- **13 November 2026 — native end-to-end tests:** official Antigravity CLI 1.5.8, a local Bridge and a disposable WordPress site running AI Puffer 2.5.28. OAuth sign-in, tool discovery, content reads, draft creation and editing, missing-content recovery, a Read only downgrade, and revocation passed. A fresh CLI process reused the saved connection.
-- **23 November 2026 — review refresh:** strict package validation passed with the official CLI 1.5.8. All 48 targeted Bridge OAuth, MCP access and catalog regression tests passed, including Google's client metadata, PKCE, optional persistent access, refresh-token rotation and authorization-code replay rejection. The live service's OAuth discovery endpoints were checked separately.
-
-The native tests used local fixtures for Cloud identity and billing. They do not certify production billing or the separate Antigravity IDE/App interfaces. The November 23 automated checks do not represent a new native end-to-end run.
-
-For a review on a disposable WordPress website:
-
-1. Follow the connection steps above and choose the least access needed. Read only is enough for the first request.
-2. Ask “Show me an overview of my WordPress website. Do not change anything.”
-3. To test writes, choose Trusted access on that disposable website and ask for a welcome draft without publishing it. Ask for an edit to that same draft, and verify its draft status in WordPress.
-4. Change the connection to Read only in WordPress and confirm that a new change is refused.
-5. Revoke the connection in WordPress and confirm Antigravity can no longer access that website.
-
-Contact [support@aipower.org](mailto:support@aipower.org) for review assistance. Never include WordPress credentials or access tokens in GitHub issues.
+This connector package is licensed under the [MIT License](LICENSE).
